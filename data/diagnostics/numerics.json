@@ -1,0 +1,29 @@
+[
+  {
+    "pool": "1e-15",
+    "tolerance": "1e-10",
+    "states": 378,
+    "changed_sets": 0,
+    "max_score_difference": 0.0,
+    "convolution_steps": 9512,
+    "max_mass_pooled_per_step": 0.0
+  },
+  {
+    "pool": "0.0",
+    "tolerance": "1e-12",
+    "states": 378,
+    "changed_sets": 0,
+    "max_score_difference": 0.0,
+    "convolution_steps": 9512,
+    "max_mass_pooled_per_step": 0.0
+  },
+  {
+    "pool": "1e-12",
+    "tolerance": "1e-8",
+    "states": 378,
+    "changed_sets": 0,
+    "max_score_difference": 0.0,
+    "convolution_steps": 9512,
+    "max_mass_pooled_per_step": 0.0
+  }
+]

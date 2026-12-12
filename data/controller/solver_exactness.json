@@ -1,0 +1,17 @@
+{
+  "cdbb_calls": 373,
+  "failed_rows": 0,
+  "maximum_absolute_scalar_difference": 0.0,
+  "mismatch_count": 0,
+  "oracle_compared_calls": 373,
+  "oracle_skipped_above_bound_calls": 0,
+  "passing_rows": 60,
+  "pruning_totals": {
+    "bound_pruned_nodes": 770,
+    "certificate_evaluations": 471,
+    "dominance_pruned_nodes": 0,
+    "explored_nodes": 7596,
+    "feasibility_pruned_nodes": 2556
+  },
+  "status": "PASS"
+}

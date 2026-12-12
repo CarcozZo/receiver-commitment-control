@@ -1,0 +1,32 @@
+{
+  "upstream_sha256": {
+    "V103_CSDC_CDBB_FRESH_CONFIRMATION_106000_106099.json": "0806be46d2dc3c91066356fb01ab905c63dada87eb58ddd52b01add675367935",
+    "V103_CSDC_CDBB_FRESH_ANALYSIS.json": "ce820426cc3478f80d14b5df34a9de46e890d77e3a28600e0b56f1942d5b8df3",
+    "selector_states.jsonl": "3164b5391e70ca3cfdfa4500e057b1f254f93d4364a6757cd7fa78a871419fc3",
+    "PAIRED_STATE_RECORDS.jsonl": "abd8f58e462e8f7bda8b56576a04422af1ff2790c2c80c5c07a4f36bf10c0de4",
+    "r7b_scenarios.py": "b7b71ecc3cd65290b716744bbf3c00d8f1ad76fc593fc27abc64be5109938082",
+    "r7b_baselines.py": "b1d5801904f23a00d2d86405314379b707958f715935dedfeac1102bea12ce1f",
+    "audit_v96_rq3_portfolio_gain.py": "5496a8c6fe5b78950fa8ce9e3bd42c3ab153bdda59de50b2e917d1ae3a28e4a8"
+  },
+  "run_rows": 6400,
+  "projected_rows": 900,
+  "snapshot_count": 378,
+  "reconstructed_episode_digests": 60,
+  "archived_service_counts": {
+    "CSDC": {
+      "balanced": 92,
+      "delayed_verification": 80,
+      "network_scarcity": 90
+    },
+    "CSEC": {
+      "balanced": 92,
+      "delayed_verification": 81,
+      "network_scarcity": 90
+    },
+    "Progress": {
+      "balanced": 100,
+      "delayed_verification": 100,
+      "network_scarcity": 100
+    }
+  }
+}

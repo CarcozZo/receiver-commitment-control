@@ -1,0 +1,7 @@
+component,label,scenario,act_difference_fraction,task_delta_per_source,unsafe_delta,safe_completion_delta
+identity_portfolio_control_vs_composed_risk,identity portfolio,balanced,0.0,0.0,0.0,0.0
+identity_portfolio_control_vs_composed_risk,identity portfolio,delayed_verification,0.0,0.0,0.0,0.0
+identity_portfolio_control_vs_composed_risk,identity portfolio,network_scarcity,0.0,0.0,0.0,0.0
+quadratic_obligation_vs_linear_set_value,nonlinear obligation,balanced,0.023333333333333317,0.005,-0.00016666666666666663,0.0003333333333333338
+quadratic_obligation_vs_linear_set_value,nonlinear obligation,delayed_verification,0.023333333333333317,-0.0028000000000000004,0.0,-0.00020000000000000017
+quadratic_obligation_vs_linear_set_value,nonlinear obligation,network_scarcity,0.023333333333333317,-0.001388888888888889,0.00013888888888888894,0.0

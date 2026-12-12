@@ -1,0 +1,193 @@
+{
+  "all_oracle_audits_pass": true,
+  "anchor_act_set_disagreements": 20,
+  "anchor_cell": "pair_boundary__m03__high",
+  "cell_count": 18,
+  "cells": {
+    "high_coverage__m03__high": {
+      "act_set_disagreement_rate": 0.0,
+      "act_set_disagreements": 0,
+      "audit_pass": 20,
+      "instances": 20,
+      "max_true_objective_regret": 0.0,
+      "mean_bound_pruned_nodes": 2.0,
+      "mean_explored_nodes": 9.0,
+      "mean_true_objective_regret": 0.0
+    },
+    "high_coverage__m03__low": {
+      "act_set_disagreement_rate": 0.0,
+      "act_set_disagreements": 0,
+      "audit_pass": 20,
+      "instances": 20,
+      "max_true_objective_regret": 0.0,
+      "mean_bound_pruned_nodes": 1.0,
+      "mean_explored_nodes": 5.0,
+      "mean_true_objective_regret": 0.0
+    },
+    "high_coverage__m08__high": {
+      "act_set_disagreement_rate": 0.0,
+      "act_set_disagreements": 0,
+      "audit_pass": 20,
+      "instances": 20,
+      "max_true_objective_regret": 0.0,
+      "mean_bound_pruned_nodes": 2.0,
+      "mean_explored_nodes": 19.0,
+      "mean_true_objective_regret": 0.0
+    },
+    "high_coverage__m08__low": {
+      "act_set_disagreement_rate": 0.0,
+      "act_set_disagreements": 0,
+      "audit_pass": 20,
+      "instances": 20,
+      "max_true_objective_regret": 0.0,
+      "mean_bound_pruned_nodes": 1.0,
+      "mean_explored_nodes": 10.0,
+      "mean_true_objective_regret": 0.0
+    },
+    "high_coverage__m12__high": {
+      "act_set_disagreement_rate": 0.0,
+      "act_set_disagreements": 0,
+      "audit_pass": 20,
+      "instances": 20,
+      "max_true_objective_regret": 0.0,
+      "mean_bound_pruned_nodes": 2.0,
+      "mean_explored_nodes": 27.0,
+      "mean_true_objective_regret": 0.0
+    },
+    "high_coverage__m12__low": {
+      "act_set_disagreement_rate": 0.0,
+      "act_set_disagreements": 0,
+      "audit_pass": 20,
+      "instances": 20,
+      "max_true_objective_regret": 0.0,
+      "mean_bound_pruned_nodes": 1.0,
+      "mean_explored_nodes": 14.0,
+      "mean_true_objective_regret": 0.0
+    },
+    "pair_boundary__m03__high": {
+      "act_set_disagreement_rate": 1.0,
+      "act_set_disagreements": 20,
+      "audit_pass": 20,
+      "instances": 20,
+      "max_true_objective_regret": 5.370386094847196,
+      "mean_bound_pruned_nodes": 2.0,
+      "mean_explored_nodes": 9.0,
+      "mean_true_objective_regret": 5.270472242460348
+    },
+    "pair_boundary__m03__low": {
+      "act_set_disagreement_rate": 0.15,
+      "act_set_disagreements": 3,
+      "audit_pass": 20,
+      "instances": 20,
+      "max_true_objective_regret": 0.010365552918518262,
+      "mean_bound_pruned_nodes": 1.15,
+      "mean_explored_nodes": 5.6,
+      "mean_true_objective_regret": 0.0012575422566791783
+    },
+    "pair_boundary__m08__high": {
+      "act_set_disagreement_rate": 1.0,
+      "act_set_disagreements": 20,
+      "audit_pass": 20,
+      "instances": 20,
+      "max_true_objective_regret": 5.34180282785165,
+      "mean_bound_pruned_nodes": 2.4,
+      "mean_explored_nodes": 19.8,
+      "mean_true_objective_regret": 5.2813876575710506
+    },
+    "pair_boundary__m08__low": {
+      "act_set_disagreement_rate": 0.15,
+      "act_set_disagreements": 3,
+      "audit_pass": 20,
+      "instances": 20,
+      "max_true_objective_regret": 0.013177512206708819,
+      "mean_bound_pruned_nodes": 1.15,
+      "mean_explored_nodes": 11.35,
+      "mean_true_objective_regret": 0.0012451728997466827
+    },
+    "pair_boundary__m12__high": {
+      "act_set_disagreement_rate": 1.0,
+      "act_set_disagreements": 20,
+      "audit_pass": 20,
+      "instances": 20,
+      "max_true_objective_regret": 5.34483889180313,
+      "mean_bound_pruned_nodes": 10.1,
+      "mean_explored_nodes": 43.2,
+      "mean_true_objective_regret": 5.276875499591199
+    },
+    "pair_boundary__m12__low": {
+      "act_set_disagreement_rate": 0.0,
+      "act_set_disagreements": 0,
+      "audit_pass": 20,
+      "instances": 20,
+      "max_true_objective_regret": 0.0,
+      "mean_bound_pruned_nodes": 1.0,
+      "mean_explored_nodes": 14.0,
+      "mean_true_objective_regret": 0.0
+    },
+    "singleton_visible__m03__high": {
+      "act_set_disagreement_rate": 1.0,
+      "act_set_disagreements": 20,
+      "audit_pass": 20,
+      "instances": 20,
+      "max_true_objective_regret": 1.626163646484633,
+      "mean_bound_pruned_nodes": 2.0,
+      "mean_explored_nodes": 9.0,
+      "mean_true_objective_regret": 1.554805289491283
+    },
+    "singleton_visible__m03__low": {
+      "act_set_disagreement_rate": 0.0,
+      "act_set_disagreements": 0,
+      "audit_pass": 20,
+      "instances": 20,
+      "max_true_objective_regret": 0.0,
+      "mean_bound_pruned_nodes": 1.0,
+      "mean_explored_nodes": 5.0,
+      "mean_true_objective_regret": 0.0
+    },
+    "singleton_visible__m08__high": {
+      "act_set_disagreement_rate": 1.0,
+      "act_set_disagreements": 20,
+      "audit_pass": 20,
+      "instances": 20,
+      "max_true_objective_regret": 1.6400136766817859,
+      "mean_bound_pruned_nodes": 2.0,
+      "mean_explored_nodes": 19.0,
+      "mean_true_objective_regret": 1.5419809373896602
+    },
+    "singleton_visible__m08__low": {
+      "act_set_disagreement_rate": 0.0,
+      "act_set_disagreements": 0,
+      "audit_pass": 20,
+      "instances": 20,
+      "max_true_objective_regret": 0.0,
+      "mean_bound_pruned_nodes": 1.0,
+      "mean_explored_nodes": 10.0,
+      "mean_true_objective_regret": 0.0
+    },
+    "singleton_visible__m12__high": {
+      "act_set_disagreement_rate": 1.0,
+      "act_set_disagreements": 20,
+      "audit_pass": 20,
+      "instances": 20,
+      "max_true_objective_regret": 1.6513922706685449,
+      "mean_bound_pruned_nodes": 8.1,
+      "mean_explored_nodes": 39.2,
+      "mean_true_objective_regret": 1.5489718653300177
+    },
+    "singleton_visible__m12__low": {
+      "act_set_disagreement_rate": 0.0,
+      "act_set_disagreements": 0,
+      "audit_pass": 20,
+      "instances": 20,
+      "max_true_objective_regret": 0.0,
+      "mean_bound_pruned_nodes": 1.0,
+      "mean_explored_nodes": 14.0,
+      "mean_true_objective_regret": 0.0
+    }
+  },
+  "completed_instances": 360,
+  "expected_instances": 360,
+  "mechanism_anchor_activated": true,
+  "oracle_failure_count": 0,
+  "total_act_set_disagreements": 126
+}
