@@ -21,13 +21,7 @@ def setup_ieee_style() -> None:
     mpl.rcParams.update(
         {
             "font.family": "serif",
-            "font.serif": [
-                "Times New Roman",
-                "Times",
-                "Nimbus Roman",
-                "DejaVu Serif",
-                "serif",
-            ],
+            "font.serif": ["DejaVu Serif"],
             "font.size": 6.2,
             "axes.labelsize": 6.2,
             "xtick.labelsize": 5.2,
@@ -41,6 +35,7 @@ def setup_ieee_style() -> None:
             "pdf.fonttype": 42,
             "ps.fonttype": 42,
             "svg.fonttype": "none",
+            "svg.hashsalt": "receiver-service",
             "savefig.facecolor": "white",
             "figure.facecolor": "white",
         }
@@ -58,12 +53,17 @@ def style_axes(ax: plt.Axes, grid_axis: str = "both") -> None:
         spine.set_linewidth(0.58)
 
 
-def save_pub(fig: plt.Figure, stem: Path, png_dpi: int = 520) -> list[str]:
+def save_pub(
+    fig: plt.Figure, stem: Path, png_dpi: int = 520, *, crop: bool = True
+) -> list[str]:
     stem.parent.mkdir(parents=True, exist_ok=True)
     exports: list[str] = []
-    for suffix in [".svg", ".pdf", ".png"]:
+    bounds = {"bbox_inches": "tight", "pad_inches": 0.025} if crop else {}
+    # Timestamps otherwise change the file even when the plot is identical.
+    metadata = {".pdf": {"CreationDate": None}, ".svg": {"Date": None}, ".png": {}}
+    for suffix, attributes in metadata.items():
         path = stem.with_suffix(suffix)
-        fig.savefig(path, dpi=png_dpi, bbox_inches="tight", pad_inches=0.025)
+        fig.savefig(path, dpi=png_dpi, metadata=attributes, **bounds)
         exports.append(str(path))
     plt.close(fig)
     return exports

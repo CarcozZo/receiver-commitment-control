@@ -21,9 +21,9 @@ schedule repairs.
 
 ![A demand update becomes stale during inference. The receiver fixes the authorized set, uses remaining capacity for verification, and records outcomes in the commitment ledger.](docs/receiver-commitment.png)
 
-*Figure 1. Receiver-side commitment control in a wireless edge service. Follow
-the blue timeline from a pending request to execution. The feedback path
-returns the outcome to the ledger for the next decision.*
+*Figure 1. The receiver checks how much service the pending requests can
+cover. CSDC selects the action set, then uses spare capacity for verification.
+Available capacity and observed outcomes inform the next decision.*
 
 ## Method
 
@@ -93,18 +93,22 @@ python plots/plot_latency.py --source data/latency/dose_response.csv --output-di
 python plots/plot_results.py --source-root data --output-dir figures
 ```
 
-The scripts write PDF, SVG, and PNG files to `figures/`. Figures 3 and 5 use
-the same data as the paper with minor differences in label layout.
-To draw only Fig. 6, use
+The scripts write PDF, SVG, and PNG files to `figures/`. To inspect the
+numbers behind Figures 3–5, open `figures/figure_inputs.json`. The paired
+reductions and confidence intervals for Figure 6 are in
+`figures/fig6_network_displacement.csv`. To draw only Figure 6, use
 `python plots/plot_network.py --source-dir data/network --output-dir figures`.
 
 | Figure | Data behind the plot |
 | --- | --- |
 | 2. Inference delay and validity loss | [Matched hazard and no-hazard curves](data/latency/dose_response.csv) |
-| 3. Progress and safety by regime | [Controller operating points](data/controller/operating_region.csv) |
-| 4. When joint selection changes the authorized set | [Portfolio summaries](data/portfolio/summary.json) and [360 stress-state records](data/portfolio/raw_records.jsonl) |
+| 3. Progress and safety at the service threshold | [16 controllers across three regimes](data/controller/operating_region.csv) |
+| 4. When joint selection changes the authorized set | [378 trajectory comparisons](data/portfolio/natural_comparison.jsonl) and [360 stress states](data/portfolio/raw_records.jsonl) |
 | 5. Solver time and exactness | [Episode runtimes](data/controller/runtime_rows.csv) and [exhaustive comparisons](data/controller/solver_exactness.json) |
 | 6. Packet traffic and queue occupancy | [360 fixed-schedule ns-3 replays](data/network/per_run_metrics.csv) |
+
+The paper figures use DejaVu Serif. The reference rendering environment
+uses Python 3.10, NumPy 1.26.4, Matplotlib 3.10.8, and SciPy 1.15.3.
 
 ### Check the numerical results
 

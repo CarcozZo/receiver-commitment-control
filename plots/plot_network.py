@@ -10,12 +10,7 @@ from pathlib import Path
 
 import numpy as np
 
-from style import (
-    INK,
-    MID_GRAY,
-    TEAL,
-    setup_ieee_style,
-)
+from style import INK, MID_GRAY, TEAL
 
 
 METHODS = ("bcvf", "sgcc", "progress", "csdc")
@@ -156,8 +151,9 @@ def paired_displacement(
 
 def plot_network(per_run_path: Path, ci_path: Path, output_dir: Path) -> list[str]:
     """Keep the single-figure CLI on the same renderer as the paper figure set."""
-    from plot_results import plot_rq5
+    from plot_results import plot_rq5, setup_plot_style
 
+    setup_plot_style()
     output_dir.mkdir(parents=True, exist_ok=True)
     exports = plot_rq5(per_run_path, ci_path, output_dir)
     rows = read_csv(per_run_path)
@@ -184,7 +180,6 @@ def main() -> int:
     parser.add_argument("--source-dir", type=Path, required=True)
     parser.add_argument("--output-dir", type=Path, required=True)
     args = parser.parse_args()
-    setup_ieee_style()
     plot_network(
         args.source_dir / "per_run_metrics.csv",
         args.source_dir / "clustered_ci.csv",

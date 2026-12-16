@@ -123,7 +123,7 @@ def plot_primary_drift(source: Path, output_dir: Path) -> list[str]:
     )
     interaction_ax.set_ylim(-0.056, 0.010)
     interaction_ax.set_yticks([-0.05, -0.03, -0.01, 0.0])
-    interaction_ax.set_ylabel("latency $\times$ validity interaction", color=TEAL)
+    interaction_ax.set_ylabel(r"latency $\times$ validity interaction", color=TEAL)
     interaction_ax.tick_params(axis="y", colors=TEAL)
     interaction_ax.spines["right"].set_color(TEAL)
     interaction_ax.spines["right"].set_linewidth(0.65)
@@ -133,7 +133,7 @@ def plot_primary_drift(source: Path, output_dir: Path) -> list[str]:
     interaction_ax.text(
         6.0,
         interaction[-1] - 0.002,
-        "$-0.038$",
+        f"${interaction[-1]:.3f}$",
         color=TEAL,
         fontsize=5.2,
         ha="right",
